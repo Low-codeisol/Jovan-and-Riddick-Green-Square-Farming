@@ -10,3 +10,12 @@ h1{
 p{
 	color: green;
 }
+
+.grid-container{
+	display: grid;
+	grid-template-columns: 2fr 1fr;
+}
+
+.item{
+	padding: 2em;
+}

@@ -1,15 +1,26 @@
 <!DOCTYPE html>
 <html>
+
 	<head>
 		<title>Green Square Farming</title> 
 		<link rel="stylesheet" href="swag.css">
 	</head>
-
-		<body>
-			<h1>Green Square Farming</h1>
-			<p id="commits">0</p>
-			<button onclick="increaseCommits()">git commit</button> 
-		</body>
 	
+		<body class="grid-container">
+
+			<div class="item">
+				<h1>Green Square Farming</h1>
+				<p id="commits">0</p> <!-- this is the amount of commits displayed-->
+				<p id="commitMultiplier">1</p>
+				<button onclick="gitCommit()">git commit</button>
+			</div>
+
+			<div class="item">						
+				<p id="upgrade1TimesBought">0</p>
+				<p id="upgrade1Price">50</p>
+				<p id="upgrade1Multiplier">0.2</p>
+				<button onclick="upgrade1Button()">git add</button>
+			</div>
+		</body>
 	<script src="counter.js"></script>
 </html>
